@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: Shamster Wheel Prototype (THROWAWAY)
+## Notes: Throwaway prototype for the hover Wheel. Not Shamster. Delete freely.
+## SavedVariables: ShamsterWheelProtoDB
+
+WheelProto.lua
